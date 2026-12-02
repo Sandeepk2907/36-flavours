@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>36 Flavours - Regional Indian Recipe Explorer</title>
+  <meta name="description" content="Explore traditional recipes from all 28 states and 8 union territories of India.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a class="brand" href="index.html">36 Flavours</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="explore.html">Explore</a>
+      <a href="state.html">States</a>
+      <a href="about.html">About</a>
+      <button type="button" id="theme-toggle" aria-label="Switch to dark mode">&#9790;</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">28 states &middot; 8 union territories</p>
+        <h1>Taste India, one state at a time.</h1>
+        <p class="lead">Pick a region on the map to discover its traditional dishes, the ingredients behind them, and the old ways they are cooked.</p>
+
+        <form class="search" action="explore.html" method="get" role="search">
+          <label for="hero-search" class="visually-hidden">Search dishes, states or ingredients</label>
+          <input id="hero-search" name="q" type="search" placeholder="Search a dish, state or ingredient">
+          <button type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- MAP (built on Day 3) -->
+    <section class="section" id="map-section">
+      <h2>Explore the map</h2>
+      <p class="muted">Click a state or union territory to see its dishes.</p>
+      <div id="map" class="map-placeholder">
+        The interactive India map goes here.
+      </div>
+    </section>
+
+    <!-- FEATURED DISHES -->
+    <section class="section alt">
+      <div class="section-head">
+        <h2>Featured dishes</h2>
+        <a href="explore.html">Browse all recipes</a>
+      </div>
+      <div id="featured" class="grid">
+        <!-- cards are inserted here by js/main.js -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p><strong>36 Flavours</strong> - a student project celebrating the food culture of every Indian state and union territory.</p>
+    <p class="small">Images and recipe sources are credited on the <a href="about.html">About page</a>.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

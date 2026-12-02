@@ -1,0 +1,12 @@
+:root {
+  --bg: #FBF4E6;
+  --ink: #2B1B12;
+  --muted: #6B5445;
+  --accent: #A8321F;
+  --green: #2F5D3A;
+  --card: #FFFDF8;
+  --border: #E6D6BC;
+  --radius: 20px;
+}
+body { margin: 0; font-family: "DM Sans", system-ui, sans-serif;
+       background: var(--bg); color: var(--ink); }
