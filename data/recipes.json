@@ -1,0 +1,7281 @@
+[
+  {
+    "id": "andhra-andhra-chicken-biryani",
+    "name": "Andhra Chicken Biryani",
+    "stateId": "andhra-pradesh",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Andhra Chicken Biryani is a well-known dish from Andhra Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Dum-cooked in a heavy-bottomed pot",
+    "ingredients": [
+      {
+        "item": "Basmati Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Chicken",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garam Masala",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mint",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Marinate chicken with yogurt, spices, and herbs for 30 minutes."
+      },
+      {
+        "title": "Step 2",
+        "text": "Fry onions, add tomatoes and marinated chicken; cook until tender."
+      },
+      {
+        "title": "Step 3",
+        "text": "Layer semi-cooked rice with chicken, herbs, and ghee."
+      },
+      {
+        "title": "Step 4",
+        "text": "Seal and dum-cook on low heat for 20 minutes."
+      }
+    ],
+    "image": "images/recipes/andhra-andhra-chicken-biryani.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "andhra-pulihora",
+    "name": "Pulihora",
+    "stateId": "andhra-pradesh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "30 min",
+    "servings": 4,
+    "story": "Pulihora is a well-known dish from Andhra Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Mixed and tempered in a wide pan",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Peanuts",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Chana Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook rice and let it cool."
+      },
+      {
+        "title": "Step 2",
+        "text": "Prepare a tamarind paste with jaggery and spices."
+      },
+      {
+        "title": "Step 3",
+        "text": "Temper mustard seeds, dals, peanuts, and curry leaves."
+      },
+      {
+        "title": "Step 4",
+        "text": "Mix the tempering and tamarind paste into the rice."
+      }
+    ],
+    "image": "images/recipes/andhra-pulihora.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "andhra-gongura-pachadi",
+    "name": "Gongura Pachadi",
+    "stateId": "andhra-pradesh",
+    "foodType": "veg",
+    "course": "side dish",
+    "time": "25 min",
+    "servings": 4,
+    "story": "Gongura Pachadi is a well-known dish from Andhra Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a side dish and reflects the flavours of its home region.",
+    "method": "Ground and tempered chutney",
+    "ingredients": [
+      {
+        "item": "Gongura Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Wash and sauté gongura leaves until soft."
+      },
+      {
+        "title": "Step 2",
+        "text": "Grind with garlic, chillies, and salt."
+      },
+      {
+        "title": "Step 3",
+        "text": "Temper mustard seeds in oil."
+      },
+      {
+        "title": "Step 4",
+        "text": "Mix the tempering into the chutney."
+      }
+    ],
+    "image": "images/recipes/andhra-gongura-pachadi.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "arunachal-bamboo-shoot-curry",
+    "name": "Bamboo Shoot Curry",
+    "stateId": "arunachal-pradesh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Bamboo Shoot Curry is a well-known dish from Arunachal Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Slow-simmered curry",
+    "ingredients": [
+      {
+        "item": "Bamboo Shoots",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Local Herbs",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil bamboo shoots to reduce bitterness."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté ginger, garlic, and chillies."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add bamboo shoots and potatoes; simmer with water."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cook until tender and season with salt."
+      }
+    ],
+    "image": "images/recipes/arunachal-bamboo-shoot-curry.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "arunachal-thukpa",
+    "name": "Thukpa",
+    "stateId": "arunachal-pradesh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Thukpa is a well-known dish from Arunachal Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Simmered noodle soup",
+    "ingredients": [
+      {
+        "item": "Noodles",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Vegetables",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Vegetable Broth",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Soy Sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Chilli",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Prepare a ginger-garlic vegetable broth."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add carrots, cabbage, and other vegetables."
+      },
+      {
+        "title": "Step 3",
+        "text": "Cook noodles separately and add to the broth."
+      },
+      {
+        "title": "Step 4",
+        "text": "Season with soy sauce and chilli."
+      }
+    ],
+    "image": "images/recipes/arunachal-thukpa.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "arunachal-apong",
+    "name": "Apong",
+    "stateId": "arunachal-pradesh",
+    "foodType": "veg",
+    "course": "beverage",
+    "time": "several days overnight rest",
+    "servings": 4,
+    "story": "Apong is a well-known dish from Arunachal Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a beverage and reflects the flavours of its home region.",
+    "method": "Traditionally fermented rice beverage",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Yeast Starter",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Water",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook and cool rice."
+      },
+      {
+        "title": "Step 2",
+        "text": "Mix with traditional yeast starter."
+      },
+      {
+        "title": "Step 3",
+        "text": "Ferment in a covered container for several days."
+      },
+      {
+        "title": "Step 4",
+        "text": "Strain before serving."
+      }
+    ],
+    "image": "images/recipes/arunachal-apong.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "assam-masor-tenga",
+    "name": "Masor Tenga",
+    "stateId": "assam",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Masor Tenga is a well-known dish from Assam, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Lightly simmered sour fish curry",
+    "ingredients": [
+      {
+        "item": "Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Fenugreek Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Fry fish lightly in mustard oil."
+      },
+      {
+        "title": "Step 2",
+        "text": "Temper fenugreek seeds and add tomatoes."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add water, turmeric, and lemon juice."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer with fish until the curry turns tangy."
+      }
+    ],
+    "image": "images/recipes/assam-masor-tenga.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "assam-khar",
+    "name": "Khar",
+    "stateId": "assam",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Khar is a well-known dish from Assam, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Alkaline vegetable preparation",
+    "ingredients": [
+      {
+        "item": "Raw Papaya",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Khar (Alkaline Filtrate)",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Prepare khar by filtering water through burnt banana-peel ash."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté garlic, ginger, and chillies in mustard oil."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add papaya and khar water."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until the papaya is tender."
+      }
+    ],
+    "image": "images/recipes/assam-khar.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "assam-pitha",
+    "name": "Pitha",
+    "stateId": "assam",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Pitha is a well-known dish from Assam, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Steamed or roasted rice cake",
+    "ingredients": [
+      {
+        "item": "Rice Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Jaggery",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Coconut",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Sesame Seeds",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Banana Leaf",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Prepare rice-flour dough."
+      },
+      {
+        "title": "Step 2",
+        "text": "Fill with jaggery, coconut, and sesame."
+      },
+      {
+        "title": "Step 3",
+        "text": "Shape into rolls or cakes."
+      },
+      {
+        "title": "Step 4",
+        "text": "Steam or roast on banana leaf."
+      }
+    ],
+    "image": "images/recipes/assam-pitha.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "bihar-litti-chokha",
+    "name": "Litti Chokha",
+    "stateId": "bihar",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Litti Chokha is a well-known dish from Bihar, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Roasted wheat balls with mashed vegetables",
+    "ingredients": [
+      {
+        "item": "Whole-Wheat Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Sattu",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Brinjal",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomato",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Potato",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Knead wheat dough and prepare spiced sattu filling."
+      },
+      {
+        "title": "Step 2",
+        "text": "Stuff and shape littis."
+      },
+      {
+        "title": "Step 3",
+        "text": "Roast over open flame or bake until crisp."
+      },
+      {
+        "title": "Step 4",
+        "text": "Mash roasted brinjal, tomato, and potato for chokha; serve together."
+      }
+    ],
+    "image": "images/recipes/bihar-litti-chokha.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "bihar-sattu-paratha",
+    "name": "Sattu Paratha",
+    "stateId": "bihar",
+    "foodType": "veg",
+    "course": "breakfast",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Sattu Paratha is a well-known dish from Bihar, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a breakfast and reflects the flavours of its home region.",
+    "method": "Stuffed griddle-cooked flatbread",
+    "ingredients": [
+      {
+        "item": "Whole-Wheat Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Sattu",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onion",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mustard Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Make a soft wheat dough."
+      },
+      {
+        "title": "Step 2",
+        "text": "Mix sattu with onion, chillies, lemon, and oil."
+      },
+      {
+        "title": "Step 3",
+        "text": "Stuff parathas and roll gently."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cook on a griddle with oil until golden."
+      }
+    ],
+    "image": "images/recipes/bihar-sattu-paratha.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "bihar-khaja",
+    "name": "Khaja",
+    "stateId": "bihar",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Khaja is a well-known dish from Bihar, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Layered fried sweet pastry",
+    "ingredients": [
+      {
+        "item": "Refined Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Water",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Knead a stiff dough with ghee."
+      },
+      {
+        "title": "Step 2",
+        "text": "Roll thin layers and fold repeatedly."
+      },
+      {
+        "title": "Step 3",
+        "text": "Deep-fry until crisp and layered."
+      },
+      {
+        "title": "Step 4",
+        "text": "Soak briefly in sugar syrup."
+      }
+    ],
+    "image": "images/recipes/bihar-khaja.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "chhattisgarh-chila",
+    "name": "Chila",
+    "stateId": "chhattisgarh",
+    "foodType": "veg",
+    "course": "breakfast",
+    "time": "25 min",
+    "servings": 4,
+    "story": "Chila is a well-known dish from Chhattisgarh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a breakfast and reflects the flavours of its home region.",
+    "method": "Griddle-cooked rice pancake",
+    "ingredients": [
+      {
+        "item": "Rice Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Urad Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Soak and grind rice and urad dal into a batter."
+      },
+      {
+        "title": "Step 2",
+        "text": "Mix in onions, chillies, and coriander."
+      },
+      {
+        "title": "Step 3",
+        "text": "Spread a thin chila on a hot griddle."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cook with oil until crisp on both sides."
+      }
+    ],
+    "image": "images/recipes/chhattisgarh-chila.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "chhattisgarh-fara",
+    "name": "Fara",
+    "stateId": "chhattisgarh",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Fara is a well-known dish from Chhattisgarh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Steamed rice dumplings",
+    "ingredients": [
+      {
+        "item": "Rice Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Chana Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Water",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Prepare a rice-flour dough."
+      },
+      {
+        "title": "Step 2",
+        "text": "Fill with spiced chana dal mixture."
+      },
+      {
+        "title": "Step 3",
+        "text": "Shape into dumplings."
+      },
+      {
+        "title": "Step 4",
+        "text": "Steam until cooked and serve with chutney."
+      }
+    ],
+    "image": "images/recipes/chhattisgarh-fara.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "chhattisgarh-aamat",
+    "name": "Aamat",
+    "stateId": "chhattisgarh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Aamat is a well-known dish from Chhattisgarh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Slow-simmered vegetable stew",
+    "ingredients": [
+      {
+        "item": "Mixed Vegetables",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Bamboo Shoots",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Local Herbs",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Chop vegetables and bamboo shoots."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add garlic, ginger, chillies, and herbs."
+      },
+      {
+        "title": "Step 3",
+        "text": "Simmer with water into a thick stew."
+      },
+      {
+        "title": "Step 4",
+        "text": "Season and serve hot with rice."
+      }
+    ],
+    "image": "images/recipes/chhattisgarh-aamat.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "goa-goan-fish-curry",
+    "name": "Goan Fish Curry",
+    "stateId": "goa",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Goan Fish Curry is a well-known dish from Goa, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Coconut-based simmered curry",
+    "ingredients": [
+      {
+        "item": "Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Kashmiri Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coriander Seeds",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Grind chillies, coriander, garlic, ginger, and tamarind into a masala."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté the masala in oil."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add coconut milk and bring to a gentle simmer."
+      },
+      {
+        "title": "Step 4",
+        "text": "Add fish and cook until flaky."
+      }
+    ],
+    "image": "images/recipes/goa-goan-fish-curry.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "goa-pork-vindaloo",
+    "name": "Pork Vindaloo",
+    "stateId": "goa",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "70 min",
+    "servings": 4,
+    "story": "Pork Vindaloo is a well-known dish from Goa, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Vinegar-marinated slow-cooked curry",
+    "ingredients": [
+      {
+        "item": "Pork",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Vinegar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Dried Red Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Marinate pork with vinegar, garlic, ginger, and spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté onions and the ground masala."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add pork and cook slowly."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until tender and tangy."
+      }
+    ],
+    "image": "images/recipes/goa-pork-vindaloo.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "goa-bebinca",
+    "name": "Bebinca",
+    "stateId": "goa",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "90 min",
+    "servings": 4,
+    "story": "Bebinca is a well-known dish from Goa, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Layered baked coconut pudding",
+    "ingredients": [
+      {
+        "item": "Eggs",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Refined Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Nutmeg",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Mix eggs, coconut milk, sugar, flour, and nutmeg."
+      },
+      {
+        "title": "Step 2",
+        "text": "Cook thin layers one at a time in a hot pan."
+      },
+      {
+        "title": "Step 3",
+        "text": "Brush each layer with ghee."
+      },
+      {
+        "title": "Step 4",
+        "text": "Stack layers to form a multi-layered pudding."
+      }
+    ],
+    "image": "images/recipes/goa-bebinca.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "gujarat-dhokla",
+    "name": "Dhokla",
+    "stateId": "gujarat",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Dhokla is a well-known dish from Gujarat, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Steamed gram-flour cake",
+    "ingredients": [
+      {
+        "item": "Besan",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Fruit Salt",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Mix besan, yogurt, ginger, chillies, and water."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add fruit salt just before steaming."
+      },
+      {
+        "title": "Step 3",
+        "text": "Steam until spongy."
+      },
+      {
+        "title": "Step 4",
+        "text": "Pour over a tempering of mustard seeds, curry leaves, sugar, and water."
+      }
+    ],
+    "image": "images/recipes/gujarat-dhokla.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "gujarat-undhiyu",
+    "name": "Undhiyu",
+    "stateId": "gujarat",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "75 min",
+    "servings": 4,
+    "story": "Undhiyu is a well-known dish from Gujarat, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Slow-cooked winter vegetable medley",
+    "ingredients": [
+      {
+        "item": "Mixed Vegetables",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Sweet Potato",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yam",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Brinjal",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Beans",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Peanuts",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Spices",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Prepare a spiced coconut-peanut masala."
+      },
+      {
+        "title": "Step 2",
+        "text": "Stuff vegetables with the masala."
+      },
+      {
+        "title": "Step 3",
+        "text": "Layer vegetables in a heavy pot."
+      },
+      {
+        "title": "Step 4",
+        "text": "Slow-cook until tender."
+      }
+    ],
+    "image": "images/recipes/gujarat-undhiyu.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "gujarat-fafda-jalebi",
+    "name": "Fafda Jalebi",
+    "stateId": "gujarat",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Fafda Jalebi is a well-known dish from Gujarat, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Crispy snack with syrup-soaked jalebi",
+    "ingredients": [
+      {
+        "item": "Gram Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Carom Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Saffron",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Refined Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Make a crisp fafda dough with gram flour and carom seeds."
+      },
+      {
+        "title": "Step 2",
+        "text": "Fry fafdas until crisp."
+      },
+      {
+        "title": "Step 3",
+        "text": "Prepare jalebi batter and ferment briefly."
+      },
+      {
+        "title": "Step 4",
+        "text": "Pipe and fry jalebis, then soak in saffron syrup."
+      }
+    ],
+    "image": "images/recipes/gujarat-fafda-jalebi.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "haryana-bajra-khichdi",
+    "name": "Bajra Khichdi",
+    "stateId": "haryana",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Bajra Khichdi is a well-known dish from Haryana, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "One-pot millet and lentil dish",
+    "ingredients": [
+      {
+        "item": "Bajra",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Moong Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Onion",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Roast bajra lightly."
+      },
+      {
+        "title": "Step 2",
+        "text": "Cook bajra and moong dal with water."
+      },
+      {
+        "title": "Step 3",
+        "text": "Temper cumin, onion, ginger, and chillies in ghee."
+      },
+      {
+        "title": "Step 4",
+        "text": "Mix the tempering into the khichdi."
+      }
+    ],
+    "image": "images/recipes/haryana-bajra-khichdi.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "haryana-bajre-ki-roti",
+    "name": "Bajre ki Roti",
+    "stateId": "haryana",
+    "foodType": "veg",
+    "course": "bread",
+    "time": "30 min",
+    "servings": 4,
+    "story": "Bajre ki Roti is a well-known dish from Haryana, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a bread and reflects the flavours of its home region.",
+    "method": "Millet flatbread",
+    "ingredients": [
+      {
+        "item": "Bajra Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Water",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Knead bajra flour with warm water."
+      },
+      {
+        "title": "Step 2",
+        "text": "Shape into thick rotis."
+      },
+      {
+        "title": "Step 3",
+        "text": "Cook on a griddle and finish over direct flame."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve with ghee."
+      }
+    ],
+    "image": "images/recipes/haryana-bajre-ki-roti.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "haryana-kadhi-pakora",
+    "name": "Kadhi Pakora",
+    "stateId": "haryana",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Kadhi Pakora is a well-known dish from Haryana, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Yogurt curry with gram-flour fritters",
+    "ingredients": [
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Besan",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Red Chilli",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Make thick besan pakoras and fry them."
+      },
+      {
+        "title": "Step 2",
+        "text": "Whisk yogurt with besan and water."
+      },
+      {
+        "title": "Step 3",
+        "text": "Simmer the kadhi with spices."
+      },
+      {
+        "title": "Step 4",
+        "text": "Add pakoras and finish with a tempering."
+      }
+    ],
+    "image": "images/recipes/haryana-kadhi-pakora.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "himachal-chha-gosht",
+    "name": "Chha Gosht",
+    "stateId": "himachal-pradesh",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Chha Gosht is a well-known dish from Himachal Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Yogurt-based slow-cooked mutton curry",
+    "ingredients": [
+      {
+        "item": "Mutton",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Gram Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Coriander Powder",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Marinate mutton with yogurt and spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Brown the meat in ghee."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add whisked yogurt and gram flour gradually."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until the gravy thickens and meat is tender."
+      }
+    ],
+    "image": "images/recipes/himachal-chha-gosht.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "himachal-siddu",
+    "name": "Siddu",
+    "stateId": "himachal-pradesh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Siddu is a well-known dish from Himachal Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Steamed stuffed bread",
+    "ingredients": [
+      {
+        "item": "Wheat Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Yeast",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Poppy Seeds",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Walnuts",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Prepare a fermented wheat dough."
+      },
+      {
+        "title": "Step 2",
+        "text": "Fill with poppy seeds, walnuts, and spices."
+      },
+      {
+        "title": "Step 3",
+        "text": "Shape and steam the siddu."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve hot with ghee or chutney."
+      }
+    ],
+    "image": "images/recipes/himachal-siddu.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "himachal-madra",
+    "name": "Madra",
+    "stateId": "himachal-pradesh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Madra is a well-known dish from Himachal Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Slow-cooked yogurt-based curry",
+    "ingredients": [
+      {
+        "item": "Chickpeas",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Coriander Powder",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Raisins",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Soak and boil chickpeas."
+      },
+      {
+        "title": "Step 2",
+        "text": "Whisk yogurt with spices."
+      },
+      {
+        "title": "Step 3",
+        "text": "Cook the yogurt gravy slowly in ghee."
+      },
+      {
+        "title": "Step 4",
+        "text": "Add chickpeas and simmer."
+      }
+    ],
+    "image": "images/recipes/himachal-madra.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "jharkhand-dhuska",
+    "name": "Dhuska",
+    "stateId": "jharkhand",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Dhuska is a well-known dish from Jharkhand, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Fried rice-and-lentil fritter",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Chana Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Soak rice and chana dal."
+      },
+      {
+        "title": "Step 2",
+        "text": "Grind into a coarse batter with aromatics."
+      },
+      {
+        "title": "Step 3",
+        "text": "Deep-fry spoonfuls until golden."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve with chutney or curry."
+      }
+    ],
+    "image": "images/recipes/jharkhand-dhuska.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "jharkhand-rugra-curry",
+    "name": "Rugra Curry",
+    "stateId": "jharkhand",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Rugra Curry is a well-known dish from Jharkhand, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Local mushroom curry",
+    "ingredients": [
+      {
+        "item": "Rugra Mushrooms",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onion",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Mustard Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Clean and sauté rugra mushrooms."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add onion, garlic, ginger, and spices."
+      },
+      {
+        "title": "Step 3",
+        "text": "Cook with a little water."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until tender."
+      }
+    ],
+    "image": "images/recipes/jharkhand-rugra-curry.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "jharkhand-thekua",
+    "name": "Thekua",
+    "stateId": "jharkhand",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Thekua is a well-known dish from Jharkhand, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Fried jaggery-wheat cookie",
+    "ingredients": [
+      {
+        "item": "Whole-Wheat Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Jaggery",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Fennel",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Melt jaggery with water."
+      },
+      {
+        "title": "Step 2",
+        "text": "Knead into a stiff wheat dough with ghee."
+      },
+      {
+        "title": "Step 3",
+        "text": "Shape small cookies with a pattern."
+      },
+      {
+        "title": "Step 4",
+        "text": "Deep-fry until crisp."
+      }
+    ],
+    "image": "images/recipes/jharkhand-thekua.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "karnataka-bisi-bele-bath",
+    "name": "Bisi Bele Bath",
+    "stateId": "karnataka",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Bisi Bele Bath is a well-known dish from Karnataka, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Spicy rice-and-lentil one-pot dish",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Toor Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Mixed Vegetables",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Bisi Bele Bath Masala",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cashews",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook rice and toor dal together."
+      },
+      {
+        "title": "Step 2",
+        "text": "Cook vegetables with tamarind and masala."
+      },
+      {
+        "title": "Step 3",
+        "text": "Combine rice, dal, and vegetable mixture."
+      },
+      {
+        "title": "Step 4",
+        "text": "Finish with ghee and fried cashews."
+      }
+    ],
+    "image": "images/recipes/karnataka-bisi-bele-bath.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "karnataka-mysore-masala-dosa",
+    "name": "Mysore Masala Dosa",
+    "stateId": "karnataka",
+    "foodType": "veg",
+    "course": "breakfast",
+    "time": "45 min + overnight rest",
+    "servings": 4,
+    "story": "Mysore Masala Dosa is a well-known dish from Karnataka, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a breakfast and reflects the flavours of its home region.",
+    "method": "Crisp fermented rice crepe",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Urad Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Fenugreek Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Red Chilli Chutney",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Butter",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Ferment rice and urad dal batter overnight."
+      },
+      {
+        "title": "Step 2",
+        "text": "Prepare spiced potato filling."
+      },
+      {
+        "title": "Step 3",
+        "text": "Spread batter on a griddle and add red chutney."
+      },
+      {
+        "title": "Step 4",
+        "text": "Fill with potatoes, add butter, and fold."
+      }
+    ],
+    "image": "images/recipes/karnataka-mysore-masala-dosa.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "karnataka-mysore-pak",
+    "name": "Mysore Pak",
+    "stateId": "karnataka",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Mysore Pak is a well-known dish from Karnataka, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Ghee-rich gram-flour sweet",
+    "ingredients": [
+      {
+        "item": "Besan",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Water",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Make a sugar syrup."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add besan to the syrup."
+      },
+      {
+        "title": "Step 3",
+        "text": "Gradually add hot ghee while stirring."
+      },
+      {
+        "title": "Step 4",
+        "text": "Pour into a tray and cut once set."
+      }
+    ],
+    "image": "images/recipes/karnataka-mysore-pak.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "kerala-appam",
+    "name": "Appam",
+    "stateId": "kerala",
+    "foodType": "veg",
+    "course": "breakfast",
+    "time": "30 min + overnight rest",
+    "servings": 4,
+    "story": "Appam is a well-known dish from Kerala, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a breakfast and reflects the flavours of its home region.",
+    "method": "Cooked in a curved pan called an appachatti",
+    "ingredients": [
+      {
+        "item": "Raw Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Coconut",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yeast",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Soak rice for several hours."
+      },
+      {
+        "title": "Step 2",
+        "text": "Grind with coconut, yeast, sugar, and salt."
+      },
+      {
+        "title": "Step 3",
+        "text": "Ferment the batter overnight."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cook in an appachatti until lacy and soft-centered."
+      }
+    ],
+    "image": "images/recipes/kerala-appam.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "kerala-kerala-sadya",
+    "name": "Kerala Sadya",
+    "stateId": "kerala",
+    "foodType": "veg",
+    "course": "feast",
+    "time": "3 hours",
+    "servings": 4,
+    "story": "Kerala Sadya is a well-known dish from Kerala, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a feast and reflects the flavours of its home region.",
+    "method": "Traditional banana-leaf feast",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Sambar",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Avial",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Thoran",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Olan",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Pachadi",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Payasam",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Papadam",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Pickle",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook rice and prepare multiple side dishes."
+      },
+      {
+        "title": "Step 2",
+        "text": "Make sambar, avial, thoran, and olan."
+      },
+      {
+        "title": "Step 3",
+        "text": "Prepare pachadi, pickles, and papadam."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve on a banana leaf, ending with payasam."
+      }
+    ],
+    "image": "images/recipes/kerala-kerala-sadya.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "kerala-malabar-fish-curry",
+    "name": "Malabar Fish Curry",
+    "stateId": "kerala",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Malabar Fish Curry is a well-known dish from Kerala, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Tangy coconut fish curry",
+    "ingredients": [
+      {
+        "item": "Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Kudampuli",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Shallots",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Kashmiri Chilli",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Sauté shallots, ginger, garlic, and curry leaves."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add ground spices and kudampuli."
+      },
+      {
+        "title": "Step 3",
+        "text": "Pour in thin coconut milk and simmer."
+      },
+      {
+        "title": "Step 4",
+        "text": "Add fish and finish with thick coconut milk."
+      }
+    ],
+    "image": "images/recipes/kerala-malabar-fish-curry.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "mp-poha-jalebi",
+    "name": "Poha Jalebi",
+    "stateId": "madhya-pradesh",
+    "foodType": "veg",
+    "course": "breakfast",
+    "time": "30 min",
+    "servings": 4,
+    "story": "Poha Jalebi is a well-known dish from Madhya Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a breakfast and reflects the flavours of its home region.",
+    "method": "Flattened-rice breakfast with sweet jalebi",
+    "ingredients": [
+      {
+        "item": "Flattened Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Peanuts",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Jalebi",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Sev",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Rinse poha and drain."
+      },
+      {
+        "title": "Step 2",
+        "text": "Temper mustard seeds, curry leaves, onions, and peanuts."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add poha, turmeric, and lemon juice."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve hot with jalebi and sev."
+      }
+    ],
+    "image": "images/recipes/mp-poha-jalebi.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "mp-dal-bafla",
+    "name": "Dal Bafla",
+    "stateId": "madhya-pradesh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "75 min",
+    "servings": 4,
+    "story": "Dal Bafla is a well-known dish from Madhya Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Wheat dumplings with dal",
+    "ingredients": [
+      {
+        "item": "Wheat Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Toor Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomato",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Red Chilli",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Knead a stiff wheat dough and shape baflas."
+      },
+      {
+        "title": "Step 2",
+        "text": "Boil baflas until they float."
+      },
+      {
+        "title": "Step 3",
+        "text": "Crush lightly and soak in ghee."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve with spicy dal, chutney, and yogurt."
+      }
+    ],
+    "image": "images/recipes/mp-dal-bafla.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "mp-bhutte-ka-kees",
+    "name": "Bhutte ka Kees",
+    "stateId": "madhya-pradesh",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "25 min",
+    "servings": 4,
+    "story": "Bhutte ka Kees is a well-known dish from Madhya Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Grated-corn savory preparation",
+    "ingredients": [
+      {
+        "item": "Grated Corn",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Grate fresh corn."
+      },
+      {
+        "title": "Step 2",
+        "text": "Temper mustard seeds, ginger, and chillies in ghee."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add corn and milk."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cook until thick and finish with coriander."
+      }
+    ],
+    "image": "images/recipes/mp-bhutte-ka-kees.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "maharashtra-puran-poli",
+    "name": "Puran Poli",
+    "stateId": "maharashtra",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "70 min",
+    "servings": 4,
+    "story": "Puran Poli is a well-known dish from Maharashtra, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Sweet stuffed flatbread",
+    "ingredients": [
+      {
+        "item": "Chana Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Jaggery",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Wheat Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Nutmeg",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook chana dal and mash with jaggery."
+      },
+      {
+        "title": "Step 2",
+        "text": "Prepare a soft wheat dough."
+      },
+      {
+        "title": "Step 3",
+        "text": "Stuff the puran filling into the dough."
+      },
+      {
+        "title": "Step 4",
+        "text": "Roast on a griddle with ghee."
+      }
+    ],
+    "image": "images/recipes/maharashtra-puran-poli.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "maharashtra-vada-pav",
+    "name": "Vada Pav",
+    "stateId": "maharashtra",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Vada Pav is a well-known dish from Maharashtra, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Spiced potato fritter sandwich",
+    "ingredients": [
+      {
+        "item": "Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Besan",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Pav Buns",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Dry Garlic Chutney",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil and mash potatoes with spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Shape into balls and dip in besan batter."
+      },
+      {
+        "title": "Step 3",
+        "text": "Fry until golden."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve in pav with chutney."
+      }
+    ],
+    "image": "images/recipes/maharashtra-vada-pav.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "maharashtra-misal-pav",
+    "name": "Misal Pav",
+    "stateId": "maharashtra",
+    "foodType": "veg",
+    "course": "breakfast",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Misal Pav is a well-known dish from Maharashtra, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a breakfast and reflects the flavours of its home region.",
+    "method": "Sprouted-bean curry with pav",
+    "ingredients": [
+      {
+        "item": "Sprouted Moth Beans",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Misal Masala",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Farsan",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Pav Buns",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Sprout and cook moth beans."
+      },
+      {
+        "title": "Step 2",
+        "text": "Prepare a spicy misal gravy."
+      },
+      {
+        "title": "Step 3",
+        "text": "Top with farsan, onions, and lemon."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve with buttered pav."
+      }
+    ],
+    "image": "images/recipes/maharashtra-misal-pav.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "manipur-eromba",
+    "name": "Eromba",
+    "stateId": "manipur",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Eromba is a well-known dish from Manipur, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Mashed spicy potato dish",
+    "ingredients": [
+      {
+        "item": "Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Fermented Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Local Herbs",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil potatoes until soft."
+      },
+      {
+        "title": "Step 2",
+        "text": "Mash with chillies, garlic, and fermented fish."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add onions and herbs."
+      },
+      {
+        "title": "Step 4",
+        "text": "Mix until coarse and serve."
+      }
+    ],
+    "image": "images/recipes/manipur-eromba.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "manipur-chak-hao-kheer",
+    "name": "Chak-hao Kheer",
+    "stateId": "manipur",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Chak-hao Kheer is a well-known dish from Manipur, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Black-rice pudding",
+    "ingredients": [
+      {
+        "item": "Black Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cashews",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Raisins",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Soak and cook black rice until soft."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add milk and simmer."
+      },
+      {
+        "title": "Step 3",
+        "text": "Sweeten with sugar and cardamom."
+      },
+      {
+        "title": "Step 4",
+        "text": "Garnish with nuts and dried fruit."
+      }
+    ],
+    "image": "images/recipes/manipur-chak-hao-kheer.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "manipur-singju",
+    "name": "Singju",
+    "stateId": "manipur",
+    "foodType": "veg",
+    "course": "salad",
+    "time": "25 min",
+    "servings": 4,
+    "story": "Singju is a well-known dish from Manipur, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a salad and reflects the flavours of its home region.",
+    "method": "Spicy Manipuri salad",
+    "ingredients": [
+      {
+        "item": "Cabbage",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Lotus Stem",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Roasted Gram Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Sesame",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Shred cabbage and lotus stem."
+      },
+      {
+        "title": "Step 2",
+        "text": "Pound chillies and ginger into a paste."
+      },
+      {
+        "title": "Step 3",
+        "text": "Toss vegetables with the paste."
+      },
+      {
+        "title": "Step 4",
+        "text": "Add roasted gram flour and herbs."
+      }
+    ],
+    "image": "images/recipes/manipur-singju.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "meghalaya-jadoh",
+    "name": "Jadoh",
+    "stateId": "meghalaya",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Jadoh is a well-known dish from Meghalaya, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "One-pot rice-and-meat dish",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Chicken Or Pork",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Black Sesame",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Sauté onions, ginger, and meat."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add turmeric and cook briefly."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add washed rice and water."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until rice is cooked; finish with black sesame."
+      }
+    ],
+    "image": "images/recipes/meghalaya-jadoh.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "meghalaya-doh-khleh",
+    "name": "Doh Khleh",
+    "stateId": "meghalaya",
+    "foodType": "non-veg",
+    "course": "salad",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Doh Khleh is a well-known dish from Meghalaya, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a salad and reflects the flavours of its home region.",
+    "method": "Pork salad",
+    "ingredients": [
+      {
+        "item": "Pork",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Lime",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil pork until tender."
+      },
+      {
+        "title": "Step 2",
+        "text": "Chop the meat."
+      },
+      {
+        "title": "Step 3",
+        "text": "Toss with onion, ginger, and chillies."
+      },
+      {
+        "title": "Step 4",
+        "text": "Finish with lime and coriander."
+      }
+    ],
+    "image": "images/recipes/meghalaya-doh-khleh.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "meghalaya-tungrymbai",
+    "name": "Tungrymbai",
+    "stateId": "meghalaya",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Tungrymbai is a well-known dish from Meghalaya, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Fermented soybean dish",
+    "ingredients": [
+      {
+        "item": "Fermented Soybeans",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Black Sesame",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Sauté onion, ginger, and garlic."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add fermented soybeans."
+      },
+      {
+        "title": "Step 3",
+        "text": "Mix in potatoes and spices."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until well combined."
+      }
+    ],
+    "image": "images/recipes/meghalaya-tungrymbai.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "mizoram-bai",
+    "name": "Bai",
+    "stateId": "mizoram",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Bai is a well-known dish from Mizoram, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Leafy-green stew",
+    "ingredients": [
+      {
+        "item": "Mustard Greens",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Bamboo Shoots",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Fermented Soybean",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil mustard greens."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add bamboo shoots and potatoes."
+      },
+      {
+        "title": "Step 3",
+        "text": "Season with ginger, garlic, and fermented soybean."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until flavors combine."
+      }
+    ],
+    "image": "images/recipes/mizoram-bai.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "mizoram-vawksa-rep",
+    "name": "Vawksa Rep",
+    "stateId": "mizoram",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Vawksa Rep is a well-known dish from Mizoram, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Pork-and-bamboo-shoot stew",
+    "ingredients": [
+      {
+        "item": "Pork",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Bamboo Shoots",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Local Herbs",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil pork with ginger and garlic."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add bamboo shoots and chillies."
+      },
+      {
+        "title": "Step 3",
+        "text": "Simmer until the pork is tender."
+      },
+      {
+        "title": "Step 4",
+        "text": "Finish with local herbs."
+      }
+    ],
+    "image": "images/recipes/mizoram-vawksa-rep.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "mizoram-koat-pitha",
+    "name": "Koat Pitha",
+    "stateId": "mizoram",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "30 min",
+    "servings": 4,
+    "story": "Koat Pitha is a well-known dish from Mizoram, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Fried banana fritter",
+    "ingredients": [
+      {
+        "item": "Ripe Bananas",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Rice Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Mash bananas with sugar."
+      },
+      {
+        "title": "Step 2",
+        "text": "Mix in rice flour to form a thick batter."
+      },
+      {
+        "title": "Step 3",
+        "text": "Heat oil in a pan."
+      },
+      {
+        "title": "Step 4",
+        "text": "Fry spoonfuls until golden."
+      }
+    ],
+    "image": "images/recipes/mizoram-koat-pitha.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "nagaland-smoked-pork-with-bamboo-shoot",
+    "name": "Smoked Pork with Bamboo Shoot",
+    "stateId": "nagaland",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Smoked Pork with Bamboo Shoot is a well-known dish from Nagaland, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Smoked-pork bamboo-shoot stew",
+    "ingredients": [
+      {
+        "item": "Smoked Pork",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Bamboo Shoots",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Axone",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil smoked pork with ginger and garlic."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add bamboo shoots and chillies."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add axone fermented soybean."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until rich and tender."
+      }
+    ],
+    "image": "images/recipes/nagaland-smoked-pork-with-bamboo-shoot.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "nagaland-axone-chicken",
+    "name": "Axone Chicken",
+    "stateId": "nagaland",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Axone Chicken is a well-known dish from Nagaland, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Fermented-soybean chicken curry",
+    "ingredients": [
+      {
+        "item": "Chicken",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Axone",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Sauté onions, ginger, and garlic."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add chicken and brown lightly."
+      },
+      {
+        "title": "Step 3",
+        "text": "Mix in axone and chillies."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until the chicken is tender."
+      }
+    ],
+    "image": "images/recipes/nagaland-axone-chicken.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "nagaland-galho",
+    "name": "Galho",
+    "stateId": "nagaland",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Galho is a well-known dish from Nagaland, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Rice-and-greens porridge",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Leafy Greens",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Axone",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook rice until very soft."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add leafy greens and aromatics."
+      },
+      {
+        "title": "Step 3",
+        "text": "Mix in axone."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer into a porridge-like dish."
+      }
+    ],
+    "image": "images/recipes/nagaland-galho.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "odisha-dalma",
+    "name": "Dalma",
+    "stateId": "odisha",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Dalma is a well-known dish from Odisha, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Lentil-and-vegetable stew",
+    "ingredients": [
+      {
+        "item": "Toor Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Mixed Vegetables",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Coconut",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook toor dal until soft."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add vegetables, ginger, and turmeric."
+      },
+      {
+        "title": "Step 3",
+        "text": "Temper cumin and mustard seeds in ghee."
+      },
+      {
+        "title": "Step 4",
+        "text": "Combine and simmer; garnish with coconut."
+      }
+    ],
+    "image": "images/recipes/odisha-dalma.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "odisha-chhena-poda",
+    "name": "Chhena Poda",
+    "stateId": "odisha",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "70 min",
+    "servings": 4,
+    "story": "Chhena Poda is a well-known dish from Odisha, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Baked caramelized cottage-cheese dessert",
+    "ingredients": [
+      {
+        "item": "Chhena",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Semolina",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cashews",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Knead chhena with sugar and semolina."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add cardamom and cashews."
+      },
+      {
+        "title": "Step 3",
+        "text": "Bake in a greased tray until caramelized."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cool and cut into pieces."
+      }
+    ],
+    "image": "images/recipes/odisha-chhena-poda.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "odisha-pakhala-bhata",
+    "name": "Pakhala Bhata",
+    "stateId": "odisha",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "20 min + overnight soaking",
+    "servings": 4,
+    "story": "Pakhala Bhata is a well-known dish from Odisha, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Fermented rice dish",
+    "ingredients": [
+      {
+        "item": "Cooked Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Water",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onion",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cool cooked rice and soak in water."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add yogurt, cumin, chillies, and onion."
+      },
+      {
+        "title": "Step 3",
+        "text": "Temper curry leaves and mustard seeds."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve chilled or at room temperature."
+      }
+    ],
+    "image": "images/recipes/odisha-pakhala-bhata.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "punjab-sarson-da-saag",
+    "name": "Sarson da Saag",
+    "stateId": "punjab",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Sarson da Saag is a well-known dish from Punjab, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Slow-cooked winter greens",
+    "ingredients": [
+      {
+        "item": "Mustard Greens",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Spinach",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Bathua",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Maize Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil and mash mustard greens, spinach, and bathua."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add ginger, garlic, and chillies."
+      },
+      {
+        "title": "Step 3",
+        "text": "Simmer with maize flour to thicken."
+      },
+      {
+        "title": "Step 4",
+        "text": "Finish with a ghee tempering."
+      }
+    ],
+    "image": "images/recipes/punjab-sarson-da-saag.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "punjab-makki-di-roti",
+    "name": "Makki di Roti",
+    "stateId": "punjab",
+    "foodType": "veg",
+    "course": "bread",
+    "time": "30 min",
+    "servings": 4,
+    "story": "Makki di Roti is a well-known dish from Punjab, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a bread and reflects the flavours of its home region.",
+    "method": "Maize flatbread",
+    "ingredients": [
+      {
+        "item": "Maize Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Water",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Knead maize flour with warm water."
+      },
+      {
+        "title": "Step 2",
+        "text": "Pat into thick rotis by hand."
+      },
+      {
+        "title": "Step 3",
+        "text": "Cook on a griddle with ghee."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve hot with sarson da saag."
+      }
+    ],
+    "image": "images/recipes/punjab-makki-di-roti.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "punjab-amritsari-chole",
+    "name": "Amritsari Chole",
+    "stateId": "punjab",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Amritsari Chole is a well-known dish from Punjab, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Spiced chickpea curry",
+    "ingredients": [
+      {
+        "item": "Chickpeas",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chole Masala",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Tea Bag",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Anardana",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Soak and boil chickpeas with a tea bag for color."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté onion, ginger, garlic, and tomatoes."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add chole masala and anardana."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer chickpeas in the gravy."
+      }
+    ],
+    "image": "images/recipes/punjab-amritsari-chole.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "rajasthan-dal-baati-churma",
+    "name": "Dal Baati Churma",
+    "stateId": "rajasthan",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "90 min",
+    "servings": 4,
+    "story": "Dal Baati Churma is a well-known dish from Rajasthan, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Baked wheat balls with dal and sweet crumble",
+    "ingredients": [
+      {
+        "item": "Wheat Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Toor Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Chana Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Jaggery",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Spices",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Knead a stiff baati dough and bake the balls."
+      },
+      {
+        "title": "Step 2",
+        "text": "Cook mixed dal with spices."
+      },
+      {
+        "title": "Step 3",
+        "text": "Crush baked baati with jaggery and ghee for churma."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve baati with dal and churma."
+      }
+    ],
+    "image": "images/recipes/rajasthan-dal-baati-churma.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "rajasthan-laal-maas",
+    "name": "Laal Maas",
+    "stateId": "rajasthan",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "70 min",
+    "servings": 4,
+    "story": "Laal Maas is a well-known dish from Rajasthan, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Fiery slow-cooked mutton curry",
+    "ingredients": [
+      {
+        "item": "Mutton",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mathania Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Spices",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Soak and grind Mathania chillies."
+      },
+      {
+        "title": "Step 2",
+        "text": "Brown mutton in ghee with garlic and onions."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add yogurt and chilli paste."
+      },
+      {
+        "title": "Step 4",
+        "text": "Slow-cook until tender and fiery."
+      }
+    ],
+    "image": "images/recipes/rajasthan-laal-maas.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "rajasthan-ghevar",
+    "name": "Ghevar",
+    "stateId": "rajasthan",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Ghevar is a well-known dish from Rajasthan, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Honeycomb-shaped fried sweet",
+    "ingredients": [
+      {
+        "item": "Refined Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Pistachios",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Make a thin flowing batter."
+      },
+      {
+        "title": "Step 2",
+        "text": "Deep-fry in a circular mould until lacy."
+      },
+      {
+        "title": "Step 3",
+        "text": "Prepare sugar syrup."
+      },
+      {
+        "title": "Step 4",
+        "text": "Soak ghevar and garnish with nuts."
+      }
+    ],
+    "image": "images/recipes/rajasthan-ghevar.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "sikkim-momo",
+    "name": "Momo",
+    "stateId": "sikkim",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Momo is a well-known dish from Sikkim, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Steamed dumplings",
+    "ingredients": [
+      {
+        "item": "Refined Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Cabbage",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Carrots",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Soy Sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Chilli Sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Knead a soft dough."
+      },
+      {
+        "title": "Step 2",
+        "text": "Prepare a finely chopped vegetable filling."
+      },
+      {
+        "title": "Step 3",
+        "text": "Fill and pleat dumplings."
+      },
+      {
+        "title": "Step 4",
+        "text": "Steam until translucent and serve with chutney."
+      }
+    ],
+    "image": "images/recipes/sikkim-momo.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "sikkim-phagshapa",
+    "name": "Phagshapa",
+    "stateId": "sikkim",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "70 min",
+    "servings": 4,
+    "story": "Phagshapa is a well-known dish from Sikkim, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Pork-and-radish stew",
+    "ingredients": [
+      {
+        "item": "Pork Fat",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Radish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Dry Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil pork until tender."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté ginger, garlic, and chillies."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add radish and pork."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until the radish is soft."
+      }
+    ],
+    "image": "images/recipes/sikkim-phagshapa.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "sikkim-gundruk-soup",
+    "name": "Gundruk Soup",
+    "stateId": "sikkim",
+    "foodType": "veg",
+    "course": "soup",
+    "time": "30 min",
+    "servings": 4,
+    "story": "Gundruk Soup is a well-known dish from Sikkim, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a soup and reflects the flavours of its home region.",
+    "method": "Fermented-leaf soup",
+    "ingredients": [
+      {
+        "item": "Gundruk",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Soak dried gundruk."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté onion, tomato, ginger, and chillies."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add gundruk and water."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until flavorful."
+      }
+    ],
+    "image": "images/recipes/sikkim-gundruk-soup.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "tamilnadu-idli-sambar",
+    "name": "Idli Sambar",
+    "stateId": "tamil-nadu",
+    "foodType": "veg",
+    "course": "breakfast",
+    "time": "30 min + overnight rest",
+    "servings": 4,
+    "story": "Idli Sambar is a well-known dish from Tamil Nadu, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a breakfast and reflects the flavours of its home region.",
+    "method": "Steamed rice cakes with lentil stew",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Urad Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Fenugreek Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Toor Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mixed Vegetables",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Grind soaked rice and urad dal; ferment overnight."
+      },
+      {
+        "title": "Step 2",
+        "text": "Steam idlis until fluffy."
+      },
+      {
+        "title": "Step 3",
+        "text": "Cook toor dal with tamarind, vegetables, and sambar powder."
+      },
+      {
+        "title": "Step 4",
+        "text": "Temper mustard seeds and curry leaves; serve together."
+      }
+    ],
+    "image": "images/recipes/tamilnadu-idli-sambar.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "tamilnadu-chettinad-chicken",
+    "name": "Chettinad Chicken",
+    "stateId": "tamil-nadu",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "55 min",
+    "servings": 4,
+    "story": "Chettinad Chicken is a well-known dish from Tamil Nadu, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Aromatic spiced chicken curry",
+    "ingredients": [
+      {
+        "item": "Chicken",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Fennel",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Star Anise",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Dried Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Peppercorns",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Roast and grind Chettinad spices with coconut."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté onions, tomatoes, and chicken."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add the ground masala."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until the chicken is coated and tender."
+      }
+    ],
+    "image": "images/recipes/tamilnadu-chettinad-chicken.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "tamilnadu-ven-pongal",
+    "name": "Ven Pongal",
+    "stateId": "tamil-nadu",
+    "foodType": "veg",
+    "course": "breakfast",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Ven Pongal is a well-known dish from Tamil Nadu, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a breakfast and reflects the flavours of its home region.",
+    "method": "Ghee-rich savory rice-and-lentil dish",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Moong Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Black Pepper",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cashews",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook rice and moong dal until soft."
+      },
+      {
+        "title": "Step 2",
+        "text": "Temper pepper, cumin, ginger, and curry leaves in ghee."
+      },
+      {
+        "title": "Step 3",
+        "text": "Mix the tempering into the pongal."
+      },
+      {
+        "title": "Step 4",
+        "text": "Top with fried cashews."
+      }
+    ],
+    "image": "images/recipes/tamilnadu-ven-pongal.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "telangana-hyderabadi-biryani",
+    "name": "Hyderabadi Biryani",
+    "stateId": "telangana",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "90 min",
+    "servings": 4,
+    "story": "Hyderabadi Biryani is a well-known dish from Telangana, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Layered dum-cooked rice dish",
+    "ingredients": [
+      {
+        "item": "Basmati Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Chicken Or Mutton",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Saffron",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Fried Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mint",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Spices",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Marinate meat with yogurt and spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Par-cook basmati rice."
+      },
+      {
+        "title": "Step 3",
+        "text": "Layer meat and rice with saffron, mint, and fried onions."
+      },
+      {
+        "title": "Step 4",
+        "text": "Dum-cook until aromatic and tender."
+      }
+    ],
+    "image": "images/recipes/telangana-hyderabadi-biryani.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "telangana-sarva-pindi",
+    "name": "Sarva Pindi",
+    "stateId": "telangana",
+    "foodType": "veg",
+    "course": "breakfast",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Sarva Pindi is a well-known dish from Telangana, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a breakfast and reflects the flavours of its home region.",
+    "method": "Crisp rice-flour pancake",
+    "ingredients": [
+      {
+        "item": "Rice Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Peanuts",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Sesame Seeds",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Mix rice flour with peanuts, sesame, chillies, and onions."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add water to form a stiff dough."
+      },
+      {
+        "title": "Step 3",
+        "text": "Press thinly into a hot pan."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cook slowly until crisp."
+      }
+    ],
+    "image": "images/recipes/telangana-sarva-pindi.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "telangana-gongura-mutton",
+    "name": "Gongura Mutton",
+    "stateId": "telangana",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "70 min",
+    "servings": 4,
+    "story": "Gongura Mutton is a well-known dish from Telangana, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Tangy sorrel-leaf mutton curry",
+    "ingredients": [
+      {
+        "item": "Mutton",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Gongura Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Red Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook mutton with onion, ginger, and garlic."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté gongura leaves separately."
+      },
+      {
+        "title": "Step 3",
+        "text": "Mash the leaves."
+      },
+      {
+        "title": "Step 4",
+        "text": "Combine with mutton and simmer."
+      }
+    ],
+    "image": "images/recipes/telangana-gongura-mutton.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "tripura-mui-borok",
+    "name": "Mui Borok",
+    "stateId": "tripura",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Mui Borok is a well-known dish from Tripura, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Bamboo-shoot fish curry",
+    "ingredients": [
+      {
+        "item": "Bamboo Shoots",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Dried Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Local Herbs",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil bamboo shoots."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add dried fish, chillies, and aromatics."
+      },
+      {
+        "title": "Step 3",
+        "text": "Simmer with local herbs."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve with rice."
+      }
+    ],
+    "image": "images/recipes/tripura-mui-borok.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "tripura-gudok",
+    "name": "Gudok",
+    "stateId": "tripura",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Gudok is a well-known dish from Tripura, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Boiled mashed vegetable dish",
+    "ingredients": [
+      {
+        "item": "Mixed Vegetables",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Dried Fish Or Soda",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Local Herbs",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Chop vegetables."
+      },
+      {
+        "title": "Step 2",
+        "text": "Boil with chillies and aromatics."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add herbs and mash lightly."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve with rice."
+      }
+    ],
+    "image": "images/recipes/tripura-gudok.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "tripura-wahan-mosdeng",
+    "name": "Wahan Mosdeng",
+    "stateId": "tripura",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Wahan Mosdeng is a well-known dish from Tripura, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Pork-and-bamboo-shoot curry",
+    "ingredients": [
+      {
+        "item": "Pork",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Bamboo Shoots",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook pork with onion, garlic, and ginger."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add bamboo shoots and chillies."
+      },
+      {
+        "title": "Step 3",
+        "text": "Simmer with a little water."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cook until tender."
+      }
+    ],
+    "image": "images/recipes/tripura-wahan-mosdeng.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "up-awadhi-biryani",
+    "name": "Awadhi Biryani",
+    "stateId": "uttar-pradesh",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "90 min",
+    "servings": 4,
+    "story": "Awadhi Biryani is a well-known dish from Uttar Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Layered dum-cooked biryani",
+    "ingredients": [
+      {
+        "item": "Basmati Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Chicken Or Mutton",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Saffron",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Fried Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Whole Spices",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Marinate meat with yogurt and whole spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Par-cook basmati rice."
+      },
+      {
+        "title": "Step 3",
+        "text": "Layer meat and rice with saffron and fried onions."
+      },
+      {
+        "title": "Step 4",
+        "text": "Dum-cook gently until aromatic."
+      }
+    ],
+    "image": "images/recipes/up-awadhi-biryani.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "up-tokri-chaat",
+    "name": "Tokri Chaat",
+    "stateId": "uttar-pradesh",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Tokri Chaat is a well-known dish from Uttar Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Fried potato-basket chaat",
+    "ingredients": [
+      {
+        "item": "Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Refined Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Tamarind Chutney",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mint Chutney",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Sev",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Pomegranate",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Spices",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Make a crisp fried potato basket."
+      },
+      {
+        "title": "Step 2",
+        "text": "Fill with boiled potatoes and chickpeas."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add yogurt and chutneys."
+      },
+      {
+        "title": "Step 4",
+        "text": "Top with sev and pomegranate."
+      }
+    ],
+    "image": "images/recipes/up-tokri-chaat.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "up-balushahi",
+    "name": "Balushahi",
+    "stateId": "uttar-pradesh",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Balushahi is a well-known dish from Uttar Pradesh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Flaky syrup-soaked sweet",
+    "ingredients": [
+      {
+        "item": "Refined Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Pistachios",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Knead a soft dough with ghee and yogurt."
+      },
+      {
+        "title": "Step 2",
+        "text": "Shape small discs with a dent in the center."
+      },
+      {
+        "title": "Step 3",
+        "text": "Deep-fry slowly until golden."
+      },
+      {
+        "title": "Step 4",
+        "text": "Soak in cardamom sugar syrup and garnish."
+      }
+    ],
+    "image": "images/recipes/up-balushahi.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "uttarakhand-kafuli",
+    "name": "Kafuli",
+    "stateId": "uttarakhand",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Kafuli is a well-known dish from Uttarakhand, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Thick green leafy curry",
+    "ingredients": [
+      {
+        "item": "Spinach",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Fenugreek Leaves",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Rice Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Buttermilk",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Blanch and grind spinach and fenugreek leaves."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté ginger, garlic, and chillies."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add greens and rice-flour slurry."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer; finish with buttermilk."
+      }
+    ],
+    "image": "images/recipes/uttarakhand-kafuli.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "uttarakhand-aloo-ke-gutke",
+    "name": "Aloo ke Gutke",
+    "stateId": "uttarakhand",
+    "foodType": "veg",
+    "course": "side dish",
+    "time": "30 min",
+    "servings": 4,
+    "story": "Aloo ke Gutke is a well-known dish from Uttarakhand, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a side dish and reflects the flavours of its home region.",
+    "method": "Spiced potato stir-fry",
+    "ingredients": [
+      {
+        "item": "Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Coriander Powder",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Red Chilli",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Jakhiya Or Pahadi Spices",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil and cube potatoes."
+      },
+      {
+        "title": "Step 2",
+        "text": "Temper cumin and spices in mustard oil."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add potatoes and toss well."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cook until lightly crisp."
+      }
+    ],
+    "image": "images/recipes/uttarakhand-aloo-ke-gutke.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "uttarakhand-bal-mithai",
+    "name": "Bal Mithai",
+    "stateId": "uttarakhand",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "70 min",
+    "servings": 4,
+    "story": "Bal Mithai is a well-known dish from Uttarakhand, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Caramelized khoya sweet",
+    "ingredients": [
+      {
+        "item": "Khoya",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Sugar Balls",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook khoya until brown and thick."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sweeten and flavor with cardamom."
+      },
+      {
+        "title": "Step 3",
+        "text": "Shape into small squares."
+      },
+      {
+        "title": "Step 4",
+        "text": "Coat with sugar balls."
+      }
+    ],
+    "image": "images/recipes/uttarakhand-bal-mithai.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "westbengal-machher-jhol",
+    "name": "Machher Jhol",
+    "stateId": "west-bengal",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Machher Jhol is a well-known dish from West Bengal, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Light Bengali fish curry",
+    "ingredients": [
+      {
+        "item": "Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Mustard Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Marinate and shallow-fry fish."
+      },
+      {
+        "title": "Step 2",
+        "text": "Temper cumin in mustard oil."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add onions, ginger, tomatoes, and potatoes."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer with fish until the gravy thickens."
+      }
+    ],
+    "image": "images/recipes/westbengal-machher-jhol.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "westbengal-shorshe-ilish",
+    "name": "Shorshe Ilish",
+    "stateId": "west-bengal",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Shorshe Ilish is a well-known dish from West Bengal, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Mustard-based hilsa curry",
+    "ingredients": [
+      {
+        "item": "Hilsa Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Mustard Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Green Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Grind mustard seeds into a smooth paste."
+      },
+      {
+        "title": "Step 2",
+        "text": "Marinate hilsa with turmeric and mustard paste."
+      },
+      {
+        "title": "Step 3",
+        "text": "Steam or simmer gently in mustard oil."
+      },
+      {
+        "title": "Step 4",
+        "text": "Add green chillies near the end."
+      }
+    ],
+    "image": "images/recipes/westbengal-shorshe-ilish.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "westbengal-mishti-doi",
+    "name": "Mishti Doi",
+    "stateId": "west-bengal",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "6 hours",
+    "servings": 4,
+    "story": "Mishti Doi is a well-known dish from West Bengal, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Caramelized sweet yogurt",
+    "ingredients": [
+      {
+        "item": "Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Yogurt Culture",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Reduce and caramelize milk with sugar."
+      },
+      {
+        "title": "Step 2",
+        "text": "Cool to lukewarm."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add yogurt culture and mix well."
+      },
+      {
+        "title": "Step 4",
+        "text": "Set in clay pots for several hours."
+      }
+    ],
+    "image": "images/recipes/westbengal-mishti-doi.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "andaman-andaman-fish-curry",
+    "name": "Andaman Fish Curry",
+    "stateId": "andaman-and-nicobar-islands",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Andaman Fish Curry is a well-known dish from Andaman and Nicobar Islands, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Coconut-based island fish curry",
+    "ingredients": [
+      {
+        "item": "Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Red Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Sauté onions, tomatoes, ginger, and spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add tamarind and coconut milk."
+      },
+      {
+        "title": "Step 3",
+        "text": "Simmer gently."
+      },
+      {
+        "title": "Step 4",
+        "text": "Add fish and cook until flaky."
+      }
+    ],
+    "image": "images/recipes/andaman-andaman-fish-curry.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "andaman-grilled-fish",
+    "name": "Grilled Fish",
+    "stateId": "andaman-and-nicobar-islands",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "30 min",
+    "servings": 4,
+    "story": "Grilled Fish is a well-known dish from Andaman and Nicobar Islands, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Charcoal-grilled seafood",
+    "ingredients": [
+      {
+        "item": "Fresh Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Herbs",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Marinate fish with lemon, garlic, ginger, and chillies."
+      },
+      {
+        "title": "Step 2",
+        "text": "Rest for 20 minutes."
+      },
+      {
+        "title": "Step 3",
+        "text": "Grill over coals or a grill pan."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve with lime and salad."
+      }
+    ],
+    "image": "images/recipes/andaman-grilled-fish.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "andaman-coconut-prawn-curry",
+    "name": "Coconut Prawn Curry",
+    "stateId": "andaman-and-nicobar-islands",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Coconut Prawn Curry is a well-known dish from Andaman and Nicobar Islands, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Creamy coconut prawn curry",
+    "ingredients": [
+      {
+        "item": "Prawns",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Sauté onion, garlic, ginger, and spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add prawns and cook briefly."
+      },
+      {
+        "title": "Step 3",
+        "text": "Pour in coconut milk."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until the prawns are just cooked."
+      }
+    ],
+    "image": "images/recipes/andaman-coconut-prawn-curry.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "chandigarh-chole-bhature",
+    "name": "Chole Bhature",
+    "stateId": "chandigarh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "70 min",
+    "servings": 4,
+    "story": "Chole Bhature is a well-known dish from Chandigarh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Chickpea curry with fried bread",
+    "ingredients": [
+      {
+        "item": "Chickpeas",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Refined Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chole Masala",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Soak and cook chickpeas with spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Prepare a fermented bhature dough."
+      },
+      {
+        "title": "Step 3",
+        "text": "Deep-fry bhature until puffed."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve with chole, onions, and pickle."
+      }
+    ],
+    "image": "images/recipes/chandigarh-chole-bhature.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "chandigarh-punjabi-kadhi",
+    "name": "Punjabi Kadhi",
+    "stateId": "chandigarh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Punjabi Kadhi is a well-known dish from Chandigarh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Yogurt curry with onion fritters",
+    "ingredients": [
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Besan",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Red Chilli",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Fenugreek Leaves",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Make thick onion pakoras."
+      },
+      {
+        "title": "Step 2",
+        "text": "Whisk yogurt with besan and water."
+      },
+      {
+        "title": "Step 3",
+        "text": "Simmer kadhi with spices."
+      },
+      {
+        "title": "Step 4",
+        "text": "Add pakoras and finish with a tempering."
+      }
+    ],
+    "image": "images/recipes/chandigarh-punjabi-kadhi.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "chandigarh-tandoori-chicken",
+    "name": "Tandoori Chicken",
+    "stateId": "chandigarh",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "8 hours overnight marination + 30 min",
+    "servings": 4,
+    "story": "Tandoori Chicken is a well-known dish from Chandigarh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Clay-oven roasted chicken",
+    "ingredients": [
+      {
+        "item": "Chicken",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Ginger-Garlic Paste",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Tandoori Masala",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Red Chilli",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Score chicken and apply lemon and salt."
+      },
+      {
+        "title": "Step 2",
+        "text": "Marinate with yogurt, ginger-garlic, and tandoori masala."
+      },
+      {
+        "title": "Step 3",
+        "text": "Rest for several hours."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cook in a tandoor or oven until charred and juicy."
+      }
+    ],
+    "image": "images/recipes/chandigarh-tandoori-chicken.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "dnhdd-daman-fish-curry",
+    "name": "Daman Fish Curry",
+    "stateId": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Daman Fish Curry is a well-known dish from Dadra and Nagar Haveli and Daman and Diu, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Coconut-tamarind fish curry",
+    "ingredients": [
+      {
+        "item": "Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Red Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coriander",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Grind coconut with spices and tamarind."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté onions and tomatoes."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add the masala and water."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer fish until cooked."
+      }
+    ],
+    "image": "images/recipes/dnhdd-daman-fish-curry.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "dnhdd-seafood-pulao",
+    "name": "Seafood Pulao",
+    "stateId": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Seafood Pulao is a well-known dish from Dadra and Nagar Haveli and Daman and Diu, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Coastal rice-and-seafood pilaf",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Prawns",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Whole Spices",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Sauté whole spices, onion, ginger, and garlic."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add seafood and tomatoes."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add rice and water."
+      },
+      {
+        "title": "Step 4",
+        "text": "Cook covered until the rice is fluffy."
+      }
+    ],
+    "image": "images/recipes/dnhdd-seafood-pulao.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "dnhdd-varan-bhaat",
+    "name": "Varan Bhaat",
+    "stateId": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Varan Bhaat is a well-known dish from Dadra and Nagar Haveli and Daman and Diu, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Simple dal-and-rice meal",
+    "ingredients": [
+      {
+        "item": "Toor Dal",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Asafoetida",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook toor dal with turmeric until soft."
+      },
+      {
+        "title": "Step 2",
+        "text": "Mash lightly."
+      },
+      {
+        "title": "Step 3",
+        "text": "Temper cumin and asafoetida in ghee."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve over steamed rice."
+      }
+    ],
+    "image": "images/recipes/dnhdd-varan-bhaat.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "delhi-delhi-chaat",
+    "name": "Delhi Chaat",
+    "stateId": "delhi",
+    "foodType": "veg",
+    "course": "snack",
+    "time": "30 min",
+    "servings": 4,
+    "story": "Delhi Chaat is a well-known dish from Delhi, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a snack and reflects the flavours of its home region.",
+    "method": "Layered street-food snack",
+    "ingredients": [
+      {
+        "item": "Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chickpeas",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Papdi",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Tamarind Chutney",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Mint Chutney",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Sev",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Spices",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil potatoes and chickpeas."
+      },
+      {
+        "title": "Step 2",
+        "text": "Assemble papdi, potatoes, and chickpeas."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add chutneys, yogurt, and spices."
+      },
+      {
+        "title": "Step 4",
+        "text": "Top with sev and serve immediately."
+      }
+    ],
+    "image": "images/recipes/delhi-delhi-chaat.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "delhi-butter-chicken",
+    "name": "Butter Chicken",
+    "stateId": "delhi",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "60 min",
+    "servings": 4,
+    "story": "Butter Chicken is a well-known dish from Delhi, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Creamy tomato-based chicken curry",
+    "ingredients": [
+      {
+        "item": "Chicken",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Cashews",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Cream",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Garam Masala",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Marinate chicken in yogurt and spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Grill or pan-sear the chicken."
+      },
+      {
+        "title": "Step 3",
+        "text": "Cook a tomato-cashew gravy."
+      },
+      {
+        "title": "Step 4",
+        "text": "Finish with butter, cream, and chicken."
+      }
+    ],
+    "image": "images/recipes/delhi-butter-chicken.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "delhi-daulat-ki-chaat",
+    "name": "Daulat ki Chaat",
+    "stateId": "delhi",
+    "foodType": "veg",
+    "course": "dessert",
+    "time": "overnight",
+    "servings": 4,
+    "story": "Daulat ki Chaat is a well-known dish from Delhi, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a dessert and reflects the flavours of its home region.",
+    "method": "Winter frothy milk dessert",
+    "ingredients": [
+      {
+        "item": "Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Cream",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Saffron",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Pistachios",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Silver Leaf",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Churn milk and cream overnight in cold conditions."
+      },
+      {
+        "title": "Step 2",
+        "text": "Skim the light foam repeatedly."
+      },
+      {
+        "title": "Step 3",
+        "text": "Sweeten and flavor with saffron."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve chilled with nuts and silver leaf."
+      }
+    ],
+    "image": "images/recipes/delhi-daulat-ki-chaat.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "jk-rogan-josh",
+    "name": "Rogan Josh",
+    "stateId": "jammu-and-kashmir",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "80 min",
+    "servings": 4,
+    "story": "Rogan Josh is a well-known dish from Jammu and Kashmir, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Aromatic slow-cooked mutton curry",
+    "ingredients": [
+      {
+        "item": "Mutton",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Kashmiri Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Fennel",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger Powder",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Saffron",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Brown mutton in ghee."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add yogurt gradually while stirring."
+      },
+      {
+        "title": "Step 3",
+        "text": "Season with Kashmiri chilli, fennel, and ginger powder."
+      },
+      {
+        "title": "Step 4",
+        "text": "Slow-cook until tender and aromatic."
+      }
+    ],
+    "image": "images/recipes/jk-rogan-josh.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "jk-dum-aloo",
+    "name": "Dum Aloo",
+    "stateId": "jammu-and-kashmir",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Dum Aloo is a well-known dish from Jammu and Kashmir, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Kashmiri potato curry",
+    "ingredients": [
+      {
+        "item": "Baby Potatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Yogurt",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Kashmiri Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Fennel",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger Powder",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Spices",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil and fry baby potatoes."
+      },
+      {
+        "title": "Step 2",
+        "text": "Prepare a yogurt-spice gravy."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add potatoes to the gravy."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until the sauce coats them."
+      }
+    ],
+    "image": "images/recipes/jk-dum-aloo.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "jk-kahwa",
+    "name": "Kahwa",
+    "stateId": "jammu-and-kashmir",
+    "foodType": "veg",
+    "course": "beverage",
+    "time": "15 min",
+    "servings": 4,
+    "story": "Kahwa is a well-known dish from Jammu and Kashmir, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a beverage and reflects the flavours of its home region.",
+    "method": "Saffron-infused Kashmiri tea",
+    "ingredients": [
+      {
+        "item": "Green Tea",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Saffron",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cardamom",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Cinnamon",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Almonds",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil water with saffron, cardamom, and cinnamon."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add green tea leaves."
+      },
+      {
+        "title": "Step 3",
+        "text": "Steep briefly."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve with almonds and sugar."
+      }
+    ],
+    "image": "images/recipes/jk-kahwa.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "ladakh-thukpa",
+    "name": "Thukpa",
+    "stateId": "ladakh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Thukpa is a well-known dish from Ladakh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "High-altitude noodle soup",
+    "ingredients": [
+      {
+        "item": "Noodles",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Vegetables",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mushrooms",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Broth",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Prepare a ginger-garlic broth."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add vegetables and mushrooms."
+      },
+      {
+        "title": "Step 3",
+        "text": "Cook noodles separately."
+      },
+      {
+        "title": "Step 4",
+        "text": "Combine and simmer briefly."
+      }
+    ],
+    "image": "images/recipes/ladakh-thukpa.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "ladakh-skyu",
+    "name": "Skyu",
+    "stateId": "ladakh",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "50 min",
+    "servings": 4,
+    "story": "Skyu is a well-known dish from Ladakh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Hand-shaped pasta stew",
+    "ingredients": [
+      {
+        "item": "Wheat Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Root Vegetables",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Water",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Knead wheat dough and shape small pasta pieces."
+      },
+      {
+        "title": "Step 2",
+        "text": "Boil vegetables with aromatics."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add the pasta pieces."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until thick and cooked."
+      }
+    ],
+    "image": "images/recipes/ladakh-skyu.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "ladakh-butter-tea",
+    "name": "Butter Tea",
+    "stateId": "ladakh",
+    "foodType": "veg",
+    "course": "beverage",
+    "time": "15 min",
+    "servings": 4,
+    "story": "Butter Tea is a well-known dish from Ladakh, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a beverage and reflects the flavours of its home region.",
+    "method": "Traditional salted butter tea",
+    "ingredients": [
+      {
+        "item": "Tea Leaves",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Water",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Salt",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Milk",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Boil tea leaves in water."
+      },
+      {
+        "title": "Step 2",
+        "text": "Strain the tea."
+      },
+      {
+        "title": "Step 3",
+        "text": "Churn with butter, salt, and milk."
+      },
+      {
+        "title": "Step 4",
+        "text": "Serve hot."
+      }
+    ],
+    "image": "images/recipes/ladakh-butter-tea.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "lakshadweep-tuna-curry",
+    "name": "Tuna Curry",
+    "stateId": "lakshadweep",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Tuna Curry is a well-known dish from Lakshadweep, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Coconut-based tuna curry",
+    "ingredients": [
+      {
+        "item": "Tuna",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Red Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Sauté onion, ginger, garlic, and spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Add tuna pieces."
+      },
+      {
+        "title": "Step 3",
+        "text": "Pour in coconut milk."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer gently until the fish is cooked."
+      }
+    ],
+    "image": "images/recipes/lakshadweep-tuna-curry.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "lakshadweep-mas-kavaab",
+    "name": "Mas Kavaab",
+    "stateId": "lakshadweep",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "45 min",
+    "servings": 4,
+    "story": "Mas Kavaab is a well-known dish from Lakshadweep, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Thick coconut tuna preparation",
+    "ingredients": [
+      {
+        "item": "Tuna",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Coconut",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Rice Flour",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Grind coconut with spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté aromatics and add tuna."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add the coconut masala and a little rice flour."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer until thick."
+      }
+    ],
+    "image": "images/recipes/lakshadweep-mas-kavaab.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "lakshadweep-coconut-rice",
+    "name": "Coconut Rice",
+    "stateId": "lakshadweep",
+    "foodType": "veg",
+    "course": "main course",
+    "time": "30 min",
+    "servings": 4,
+    "story": "Coconut Rice is a well-known dish from Lakshadweep, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Coconut-tossed rice",
+    "ingredients": [
+      {
+        "item": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Fresh Coconut",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Cashews",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Mustard Seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Cook rice and let it cool."
+      },
+      {
+        "title": "Step 2",
+        "text": "Temper mustard seeds, curry leaves, and cashews."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add grated coconut and onions."
+      },
+      {
+        "title": "Step 4",
+        "text": "Toss with rice and serve."
+      }
+    ],
+    "image": "images/recipes/lakshadweep-coconut-rice.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "puducherry-meen-kuzhambu",
+    "name": "Meen Kuzhambu",
+    "stateId": "puducherry",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "40 min",
+    "servings": 4,
+    "story": "Meen Kuzhambu is a well-known dish from Puducherry, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Tangy fish curry",
+    "ingredients": [
+      {
+        "item": "Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Onions",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Tomatoes",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Curry Leaves",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Red Chillies",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Sesame Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Soak tamarind and extract pulp."
+      },
+      {
+        "title": "Step 2",
+        "text": "Sauté onions, tomatoes, garlic, and curry leaves."
+      },
+      {
+        "title": "Step 3",
+        "text": "Add ground spices and tamarind water."
+      },
+      {
+        "title": "Step 4",
+        "text": "Simmer fish in the tangy gravy."
+      }
+    ],
+    "image": "images/recipes/puducherry-meen-kuzhambu.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "puducherry-puducherry-fish-fry",
+    "name": "Puducherry Fish Fry",
+    "stateId": "puducherry",
+    "foodType": "non-veg",
+    "course": "main course",
+    "time": "35 min",
+    "servings": 4,
+    "story": "Puducherry Fish Fry is a well-known dish from Puducherry, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a main course and reflects the flavours of its home region.",
+    "method": "Crisp coastal fish fry",
+    "ingredients": [
+      {
+        "item": "Fish",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Chilli Powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Lemon",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Garlic",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Ginger",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Rice Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Make a spicy marinade with lemon, garlic, and spices."
+      },
+      {
+        "title": "Step 2",
+        "text": "Coat fish evenly."
+      },
+      {
+        "title": "Step 3",
+        "text": "Rest for 20 minutes."
+      },
+      {
+        "title": "Step 4",
+        "text": "Shallow-fry until crisp."
+      }
+    ],
+    "image": "images/recipes/puducherry-puducherry-fish-fry.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  },
+  {
+    "id": "puducherry-french-style-crepes",
+    "name": "French-Style Crepes",
+    "stateId": "puducherry",
+    "foodType": "veg",
+    "course": "breakfast",
+    "time": "30 min",
+    "servings": 4,
+    "story": "French-Style Crepes is a well-known dish from Puducherry, shaped by local ingredients and regional cooking traditions. It is commonly enjoyed as a breakfast and reflects the flavours of its home region.",
+    "method": "French-style thin pancakes",
+    "ingredients": [
+      {
+        "item": "Refined Flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Eggs",
+        "qty": 1,
+        "unit": "piece"
+      },
+      {
+        "item": "Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "Sugar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Fruit",
+        "qty": 1,
+        "unit": "piece"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Step 1",
+        "text": "Whisk flour, eggs, milk, and butter into a batter."
+      },
+      {
+        "title": "Step 2",
+        "text": "Rest the batter briefly."
+      },
+      {
+        "title": "Step 3",
+        "text": "Cook thin crepes on a flat pan."
+      },
+      {
+        "title": "Step 4",
+        "text": "Fill or top with fruit and sugar."
+      }
+    ],
+    "image": "images/recipes/puducherry-french-style-crepes.jpg",
+    "imageCredit": "Photo by NAME, Wikimedia Commons, CC BY-SA"
+  }
+]

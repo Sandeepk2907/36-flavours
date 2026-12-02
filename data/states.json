@@ -1,0 +1,326 @@
+  [
+  {
+    "id": "andhra-pradesh",
+    "name": "Andhra Pradesh",
+    "type": "state",
+    "region": "south",
+    "staples": "Rice, millets, tamarind, chillies, gongura",
+    "festivalFood": "Ugadi, Sankranti",
+    "intro": ""
+  },
+  {
+    "id": "arunachal-pradesh",
+    "name": "Arunachal Pradesh",
+    "type": "state",
+    "region": "northeast",
+    "staples": "Rice, bamboo shoots, leafy greens, fermented foods",
+    "festivalFood": "Nyokum, Losar",
+    "intro": ""
+  },
+  {
+    "id": "assam",
+    "name": "Assam",
+    "type": "state",
+    "region": "northeast",
+    "staples": "Rice, fish, mustard oil, bamboo shoots, tea",
+    "festivalFood": "Bihu",
+    "intro": ""
+  },
+  {
+    "id": "bihar",
+    "name": "Bihar",
+    "type": "state",
+    "region": "east",
+    "staples": "Rice, wheat, sattu, lentils, mustard oil",
+    "festivalFood": "Chhath Puja",
+    "intro": ""
+  },
+  {
+    "id": "chhattisgarh",
+    "name": "Chhattisgarh",
+    "type": "state",
+    "region": "central",
+    "staples": "Rice, lentils, bamboo shoots, forest produce",
+    "festivalFood": "Bastar Dussehra",
+    "intro": ""
+  },
+  {
+    "id": "goa",
+    "name": "Goa",
+    "type": "state",
+    "region": "west",
+    "staples": "Rice, fish, coconut, vinegar, kokum, spices",
+    "festivalFood": "Carnival, Christmas",
+    "intro": ""
+  },
+  {
+    "id": "gujarat",
+    "name": "Gujarat",
+    "type": "state",
+    "region": "west",
+    "staples": "Millet, gram flour, lentils, jaggery, dairy",
+    "festivalFood": "Uttarayan, Navratri",
+    "intro": ""
+  },
+  {
+    "id": "haryana",
+    "name": "Haryana",
+    "type": "state",
+    "region": "north",
+    "staples": "Bajra, wheat, dairy, ghee, lentils",
+    "festivalFood": "Teej, Baisakhi",
+    "intro": ""
+  },
+  {
+    "id": "himachal-pradesh",
+    "name": "Himachal Pradesh",
+    "type": "state",
+    "region": "north",
+    "staples": "Rice, lentils, maize, yogurt, apples, walnuts",
+    "festivalFood": "Kullu Dussehra",
+    "intro": ""
+  },
+  {
+    "id": "jharkhand",
+    "name": "Jharkhand",
+    "type": "state",
+    "region": "east",
+    "staples": "Rice, millets, forest greens, mushrooms, lentils",
+    "festivalFood": "Sarhul, Sohrai",
+    "intro": ""
+  },
+  {
+    "id": "karnataka",
+    "name": "Karnataka",
+    "type": "state",
+    "region": "south",
+    "staples": "Rice, ragi, lentils, coconut, jaggery",
+    "festivalFood": "Ugadi, Mysuru Dasara",
+    "intro": ""
+  },
+  {
+    "id": "kerala",
+    "name": "Kerala",
+    "type": "state",
+    "region": "south",
+    "staples": "Rice, coconut, curry leaves, fish, spices",
+    "festivalFood": "Onam, Vishu",
+    "intro": ""
+  },
+  {
+    "id": "madhya-pradesh",
+    "name": "Madhya Pradesh",
+    "type": "state",
+    "region": "central",
+    "staples": "Wheat, rice, lentils, corn, peanuts",
+    "festivalFood": "Bhagoria, Navratri",
+    "intro": ""
+  },
+  {
+    "id": "maharashtra",
+    "name": "Maharashtra",
+    "type": "state",
+    "region": "west",
+    "staples": "Rice, jowar, lentils, peanuts, jaggery, coconut",
+    "festivalFood": "Ganesh Chaturthi, Gudi Padwa",
+    "intro": ""
+  },
+  {
+    "id": "manipur",
+    "name": "Manipur",
+    "type": "state",
+    "region": "northeast",
+    "staples": "Rice, black rice, fermented fish, chillies, herbs",
+    "festivalFood": "Yaoshang, Ningol Chakouba",
+    "intro": ""
+  },
+  {
+    "id": "meghalaya",
+    "name": "Meghalaya",
+    "type": "state",
+    "region": "northeast",
+    "staples": "Rice, pork, bamboo shoots, sesame, fermented soybean",
+    "festivalFood": "Wangala, Shad Suk Mynsiem",
+    "intro": ""
+  },
+  {
+    "id": "mizoram",
+    "name": "Mizoram",
+    "type": "state",
+    "region": "northeast",
+    "staples": "Rice, bamboo shoots, leafy greens, pork, fermented foods",
+    "festivalFood": "Chapchar Kut",
+    "intro": ""
+  },
+  {
+    "id": "nagaland",
+    "name": "Nagaland",
+    "type": "state",
+    "region": "northeast",
+    "staples": "Rice, smoked meat, bamboo shoots, fermented soybean, chillies",
+    "festivalFood": "Hornbill Festival, Sekrenyi",
+    "intro": ""
+  },
+  {
+    "id": "odisha",
+    "name": "Odisha",
+    "type": "state",
+    "region": "east",
+    "staples": "Rice, lentils, mustard oil, vegetables, chhena",
+    "festivalFood": "Rath Yatra, Raja Parba",
+    "intro": ""
+  },
+  {
+    "id": "punjab",
+    "name": "Punjab",
+    "type": "state",
+    "region": "north",
+    "staples": "Wheat, maize, dairy, ghee, lentils, chickpeas",
+    "festivalFood": "Baisakhi, Lohri",
+    "intro": ""
+  },
+  {
+    "id": "rajasthan",
+    "name": "Rajasthan",
+    "type": "state",
+    "region": "north",
+    "staples": "Bajra, wheat, lentils, ghee, dried spices, buttermilk",
+    "festivalFood": "Teej, Gangaur",
+    "intro": ""
+  },
+  {
+    "id": "sikkim",
+    "name": "Sikkim",
+    "type": "state",
+    "region": "northeast",
+    "staples": "Rice, noodles, fermented foods, vegetables, yak dairy",
+    "festivalFood": "Losar, Pang Lhabsol",
+    "intro": ""
+  },
+  {
+    "id": "tamil-nadu",
+    "name": "Tamil Nadu",
+    "type": "state",
+    "region": "south",
+    "staples": "Rice, lentils, coconut, tamarind, curry leaves, spices",
+    "festivalFood": "Pongal, Tamil New Year",
+    "intro": ""
+  },
+  {
+    "id": "telangana",
+    "name": "Telangana",
+    "type": "state",
+    "region": "south",
+    "staples": "Rice, millets, tamarind, chillies, gongura",
+    "festivalFood": "Bathukamma, Bonalu",
+    "intro": ""
+  },
+  {
+    "id": "tripura",
+    "name": "Tripura",
+    "type": "state",
+    "region": "northeast",
+    "staples": "Rice, bamboo shoots, fish, fermented foods, local herbs",
+    "festivalFood": "Kharchi Puja, Garia Puja",
+    "intro": ""
+  },
+  {
+    "id": "uttar-pradesh",
+    "name": "Uttar Pradesh",
+    "type": "state",
+    "region": "north",
+    "staples": "Wheat, rice, lentils, dairy, ghee, spices",
+    "festivalFood": "Diwali, Holi, Eid",
+    "intro": ""
+  },
+  {
+    "id": "uttarakhand",
+    "name": "Uttarakhand",
+    "type": "state",
+    "region": "north",
+    "staples": "Mandua, rice, lentils, potatoes, ghee, forest greens",
+    "festivalFood": "Kumbh Mela, Harela",
+    "intro": ""
+  },
+  {
+    "id": "west-bengal",
+    "name": "West Bengal",
+    "type": "state",
+    "region": "east",
+    "staples": "Rice, fish, mustard oil, lentils, milk, sweets",
+    "festivalFood": "Durga Puja, Poila Boishakh",
+    "intro": ""
+  },
+  {
+    "id": "andaman-and-nicobar-islands",
+    "name": "Andaman and Nicobar Islands",
+    "type": "ut",
+    "region": "south",
+    "staples": "Seafood, coconut, rice, tropical fruits, spices",
+    "festivalFood": "Island Tourism Festival",
+    "intro": ""
+  },
+  {
+    "id": "chandigarh",
+    "name": "Chandigarh",
+    "type": "ut",
+    "region": "north",
+    "staples": "Wheat, rice, dairy, lentils, Punjabi cuisine",
+    "festivalFood": "Baisakhi, Lohri",
+    "intro": ""
+  },
+  {
+    "id": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "name": "Dadra and Nagar Haveli and Daman and Diu",
+    "type": "ut",
+    "region": "west",
+    "staples": "Rice, seafood, coconut, fish, tribal staples",
+    "festivalFood": "Nariyal Purnima, tribal festivals",
+    "intro": ""
+  },
+  {
+    "id": "delhi",
+    "name": "Delhi",
+    "type": "ut",
+    "region": "north",
+    "staples": "Wheat, rice, lentils, street food, Mughlai ingredients",
+    "festivalFood": "Diwali, Eid, Republic Day",
+    "intro": ""
+  },
+  {
+    "id": "jammu-and-kashmir",
+    "name": "Jammu and Kashmir",
+    "type": "ut",
+    "region": "north",
+    "staples": "Rice, mutton, yogurt, saffron, Kashmiri chillies",
+    "festivalFood": "Eid, Navratri, Shivratri",
+    "intro": ""
+  },
+  {
+    "id": "ladakh",
+    "name": "Ladakh",
+    "type": "ut",
+    "region": "north",
+    "staples": "Barley, wheat, yak dairy, butter, tea, noodles",
+    "festivalFood": "Losar, Hemis Festival",
+    "intro": ""
+  },
+  {
+    "id": "lakshadweep",
+    "name": "Lakshadweep",
+    "type": "ut",
+    "region": "south",
+    "staples": "Tuna, coconut, rice, seafood, tropical produce",
+    "festivalFood": "Eid, Minicoy festival",
+    "intro": ""
+  },
+  {
+    "id": "puducherry",
+    "name": "Puducherry",
+    "type": "ut",
+    "region": "south",
+    "staples": "Rice, seafood, coconut, Tamil and French influences",
+    "festivalFood": "Bastille Day, Pongal",
+    "intro": ""
+  }
+]
