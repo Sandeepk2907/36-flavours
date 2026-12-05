@@ -1,4 +1,5 @@
 import { recipeCard } from "./cards.js";
+import { initMap } from "./map.js";
 
 // ---------- Load data ----------
 const [recipes, states] = await Promise.all([
@@ -18,6 +19,7 @@ if (featured) {
     .map((r) => recipeCard(r, stateName(r.stateId)))
     .join("");
 }
+initMap(recipes, states);
 
 // ---------- Dark / light mode ----------
 const toggle = document.querySelector("#theme-toggle");

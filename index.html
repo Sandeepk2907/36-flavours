@@ -47,9 +47,14 @@
     <section class="section" id="map-section">
       <h2>Explore the map</h2>
       <p class="muted">Click a state or union territory to see its dishes.</p>
-      <div id="map" class="map-placeholder">
-        The interactive India map goes here.
-      </div>
+        <div class="map-layout">
+          <div id="map" class="map" aria-label="Interactive map of India"></div>
+           <aside class="state-panel">
+            <label for="state-select">Choose a state or UT</label>
+            <select id="state-select"></select>
+           <div id="state-info" aria-live="polite"></div>
+          </aside>
+        </div>
     </section>
 
     <!-- FEATURED DISHES -->
