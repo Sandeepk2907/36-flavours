@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore recipes - 36 Flavours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">36 Flavours</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="explore.html" aria-current="page">Explore</a>
+      <a href="state.html">States</a>
+      <a href="about.html">About</a>
+      <button type="button" id="theme-toggle" aria-label="Switch to dark mode">&#9790;</button>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="page-head">
+      <h1>Explore recipes</h1>
+      <form id="search-form" class="search" action="explore.html" method="get" role="search">
+        <label for="q" class="visually-hidden">Search recipes</label>
+        <input id="q" name="q" type="search" placeholder="Search by dish, state or ingredient">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+
+    <div class="explore-layout">
+      <aside class="filters" aria-label="Filters">
+        <div class="filters-head">
+          <span class="filters-title">Filters</span>
+          <button type="button" id="clear" class="link-button">Clear all</button>
+        </div>
+
+        <fieldset>
+          <legend>Region</legend>
+          <label><input type="checkbox" name="region" value="north"> North</label>
+          <label><input type="checkbox" name="region" value="south"> South</label>
+          <label><input type="checkbox" name="region" value="east"> East</label>
+          <label><input type="checkbox" name="region" value="west"> West</label>
+          <label><input type="checkbox" name="region" value="northeast"> Northeast</label>
+          <label><input type="checkbox" name="region" value="central"> Central</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Food type</legend>
+          <label><input type="checkbox" name="type" value="veg"> Veg</label>
+          <label><input type="checkbox" name="type" value="non-veg"> Non-veg</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Course</legend>
+          <label><input type="checkbox" name="course" value="breakfast"> Breakfast</label>
+          <label><input type="checkbox" name="course" value="snack"> Snack</label>
+          <label><input type="checkbox" name="course" value="main"> Main</label>
+          <label><input type="checkbox" name="course" value="dessert"> Dessert</label>
+          <label><input type="checkbox" name="course" value="drink"> Drink</label>
+        </fieldset>
+      </aside>
+
+      <section class="results" aria-live="polite">
+        <div class="results-head">
+          <p id="count" class="muted"></p>
+          <div class="sort">
+            <label for="sort">Sort by</label>
+            <select id="sort">
+              <option value="name">Name A to Z</option>
+              <option value="state">State</option>
+              <option value="time">Quickest first</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="empty" class="empty" hidden>No recipes match. Try fewer filters or a different word.</p>
+        <div id="results" class="grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>36 Flavours</strong> - a student project celebrating the food culture of every Indian state and union territory.</p>
+    <p class="small">Images and recipe sources are credited on the <a href="about.html">About page</a>.</p>
+  </footer>
+
+  <script type="module" src="js/explore.js"></script>
+</body>
+</html>
