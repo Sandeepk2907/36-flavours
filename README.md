@@ -13,8 +13,6 @@ An interactive explorer of traditional Indian recipes from all 28 states and 8 u
 - Dark and light mode
 - Fully responsive, with no backend or database
 
-## Screenshots
-<!-- Add 3 screenshots: home map, explore filters, recipe page -->
 
 ## Tech stack
 HTML, CSS and JavaScript (ES modules). Data is stored in JSON files. Deployed on GitHub Pages.
