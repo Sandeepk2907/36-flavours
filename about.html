@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - 36 Flavours</title>
+  <meta name="description" content="About 36 Flavours, a regional Indian recipe explorer, and its sources and credits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">36 Flavours</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="explore.html">Explore</a>
+      <a href="state.html">States</a>
+      <a href="about.html" aria-current="page">About</a>
+      <button type="button" id="theme-toggle" aria-label="Switch to dark mode">&#9790;</button>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="page-head">
+      <p class="eyebrow">About the project</p>
+      <h1>36 Flavours</h1>
+      <p class="lead">A student project that brings together the traditional food of all 28 states and 8 union territories of India. Pick a region on the map, or search for a dish, and see how it is made and where it comes from.</p>
+    </div>
+
+    <div class="facts">
+      <div class="fact">
+        <span class="fact-label">What it does</span>
+        <span>Shows traditional recipes state by state, with ingredients, steps and the cooking method behind each dish.</span>
+      </div>
+      <div class="fact">
+        <span class="fact-label">How it works</span>
+        <span>All recipes are stored in one JSON file. The map, search and filters run in the browser, so the site needs no server or database.</span>
+      </div>
+      <div class="fact">
+        <span class="fact-label">What's next</span>
+        <span>More recipes for every region, festival food notes, and a "cook with what you have" search.</span>
+      </div>
+    </div>
+
+    <section class="section-block">
+      <h2>Built with</h2>
+      <div class="chip-row">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">SVG map</span>
+        <span class="chip">GitHub Pages</span>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>Sources and credits</h2>
+      <p class="muted">Every recipe, photo and map must be credited here before the site is published.</p>
+      <ul class="credits">
+        <li><strong>Recipes:</strong> list each book, website or family contributor you used.</li>
+        <li><strong>Photos:</strong> list each photographer and licence, for example Wikimedia Commons or Unsplash.</li>
+        <li><strong>Map:</strong> name the SVG source, its licence, and any required attribution (such as "Made with amCharts"). Confirm it shows official Survey of India boundaries, including Ladakh.</li>
+      </ul>
+    </section>
+
+    <section class="section-block">
+      <h2>Disclaimer</h2>
+              <section class="section-block">
+               <h2>Connect</h2>
+               <div class="chip-row">
+                <a class="chip" href="https://github.com/sandeepk2907/36-flavours" target="_blank" rel="noopener noreferrer">GitHub repo</a>
+                <a class="chip" href="https://github.com/sandeepk2907" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+                <a class="chip" href="https://www.linkedin.com/in/sandeep-kharwar/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+               </div>
+             </section>
+      <p class="muted">Recipes are adapted from traditional sources and vary from family to family. Check quantities and cooking times for your own kitchen before you cook.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>36 Flavours</strong> - a student project celebrating the food culture of every Indian state and union territory.</p>
+    <p class="small">Images and recipe sources are credited on this page.</p>
+  </footer>
+
+  <script type="module" src="js/theme.js"></script>
+</body>
+</html>
